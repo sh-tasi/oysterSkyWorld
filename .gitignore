@@ -6,6 +6,10 @@
 .env.local
 .env*.local
 
+# ASP.NET Core - 含敏感設定（DB 連線字串、API key 等）
+**/appsettings.Development.json
+**/appsettings.Production.json
+
 # OS
 .DS_Store
 Thumbs.db

@@ -100,6 +100,38 @@ notification_settings
 
 ---
 
+## 測試策略（TDD）
+
+### 原則
+
+採用 **Test-Driven Development**：每個功能先寫測試，再寫實作。測試案例直接對應 `specs/<capability>/spec.md` 裡的 `#### Scenario`，不另外猜測案例。
+
+### 工具
+
+| 層 | 框架 |
+|----|------|
+| ASP.NET Core（Unit / Integration） | xUnit + Moq |
+| Next.js（Component / Integration） | Vitest + Testing Library |
+
+### 流程（每個 task）
+
+1. 讀該功能對應的 `spec.md`，找出所有 Scenario
+2. 將每個 Scenario 寫成一個測試（紅燈）
+3. 實作功能讓測試通過（綠燈）
+4. Refactor（保持綠燈）
+
+### 涵蓋範圍
+
+- **後端：** 每個 Use Case / Service 方法有對應的 Unit Test；Controller endpoint 有 Integration Test
+- **前端：** 核心 component 和 API 呼叫有 Vitest 測試；不追求 100% coverage
+- **不測試：** UI 細節、樣式、第三方 SDK 內部邏輯
+
+### 風險說明
+
+spec.md 的 Scenario 不會涵蓋所有邊緣情況，但已涵蓋主要路徑和已知錯誤處理。漏掉的情境可在發現時補充 spec 和測試。
+
+---
+
 ## 限制與備注
 
 - Amadeus API：開發階段使用 Sandbox（無限制）；正式環境免費方案每月 2,000 次。超過上限時顯示「服務暫時無法使用」，目前不打算升級付費方案。
