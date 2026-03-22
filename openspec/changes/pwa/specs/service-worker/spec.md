@@ -4,7 +4,7 @@
 系統 SHALL 安裝 Service Worker，以 CacheFirst 策略快取靜態資源（JS、CSS、圖片），減少重複下載。
 
 #### Scenario: 靜態資源被快取
-- **WHEN** 使用者第一次載入 skyScanner
+- **WHEN** 使用者第一次載入 FlightPulse
 - **THEN** Service Worker 安裝並快取靜態資源，後續載入使用快取版本
 
 #### Scenario: API 請求不被快取
@@ -15,5 +15,5 @@
 系統 SHALL 在無網路連線時顯示離線提示頁面，而非瀏覽器預設的錯誤頁面。
 
 #### Scenario: 無網路存取應用程式
-- **WHEN** 使用者在無網路環境開啟 skyScanner
+- **WHEN** 使用者在無網路環境開啟 FlightPulse
 - **THEN** 顯示離線提示頁面，說明需要網路連線才能搜尋機票

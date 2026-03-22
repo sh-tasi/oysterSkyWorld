@@ -1,6 +1,6 @@
 ## Context
 
-機票搜尋是 skyScanner 的核心功能。Amadeus API key 必須保密，所有 API 呼叫都在後端進行。前端只呼叫我們自己的後端，後端再去呼叫 Amadeus。
+機票搜尋是 FlightPulse 的核心功能。Amadeus API key 必須保密，所有 API 呼叫都在後端進行。前端只呼叫我們自己的後端，後端再去呼叫 Amadeus。
 
 ## Goals / Non-Goals
 

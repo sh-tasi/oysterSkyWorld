@@ -1,4 +1,4 @@
-# ✈️ skyScanner
+# ✈️ FlightPulse
 
 機票搜尋、比價與價格追蹤的個人 Web 應用。
 
@@ -59,7 +59,7 @@ brainstorming → 設計文件 → OpenSpec changes → 實作
 - `specs/` — 系統應該做什麼（可測試的需求）
 - `tasks.md` — 實作清單
 
-主設計文件：[docs/superpowers/specs/2026-03-22-skyscanner-design.md](docs/superpowers/specs/2026-03-22-skyscanner-design.md)
+主設計文件：[docs/superpowers/specs/2026-03-22-flightpulse-design.md](docs/superpowers/specs/2026-03-22-flightpulse-design.md)
 
 ---
 
@@ -80,7 +80,7 @@ npm install
 npm run dev
 
 # 後端
-cd backend/src/SkyScanner.WebApi
+cd backend/src/FlightPulse.WebApi
 cp appsettings.example.json appsettings.Development.json
 dotnet run
 ```

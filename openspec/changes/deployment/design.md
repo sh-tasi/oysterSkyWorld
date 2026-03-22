@@ -25,7 +25,7 @@ Monorepo 結構（`frontend/`、`backend/`）需要分別部署到 Vercel 和 Ra
 
 ### 2. Railway 子目錄設定
 
-在 Railway 服務設定中將 Root Directory 設為 `backend/src/SkyScanner.WebApi`。Railway 會在此目錄找到 `.csproj` 並自動 build。
+在 Railway 服務設定中將 Root Directory 設為 `backend/src/FlightPulse.WebApi`。Railway 會在此目錄找到 `.csproj` 並自動 build。
 
 ### 3. 環境變數管理
 
@@ -33,7 +33,7 @@ Monorepo 結構（`frontend/`、`backend/`）需要分別部署到 Vercel 和 Ra
 
 ### 4. 生產環境 CORS
 
-後端 `appsettings.json` 加入 `AllowedOrigins` 設定，Railway 環境變數設為 Vercel 部署網址（例如 `https://skyscanner.vercel.app`）。
+後端 `appsettings.json` 加入 `AllowedOrigins` 設定，Railway 環境變數設為 Vercel 部署網址（例如 `https://flightpulse.vercel.app`）。
 
 ## Risks / Trade-offs
 

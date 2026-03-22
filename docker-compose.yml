@@ -1,9 +1,9 @@
 services:
   postgres:
     image: postgres:16
-    container_name: skyscanner-db
+    container_name: flightpulse-db
     environment:
-      POSTGRES_DB: skyscanner
+      POSTGRES_DB: flightpulse
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
     ports:

@@ -6,7 +6,7 @@
 
 ## 2. Web App Manifest
 
-- [ ] 2.1 建立 `public/manifest.json`（name: "skyScanner", short_name: "skyScanner", display: "standalone", background_color, theme_color）
+- [ ] 2.1 建立 `public/manifest.json`（name: "FlightPulse", short_name: "FlightPulse", display: "standalone", background_color, theme_color）
 - [ ] 2.2 準備 PWA icon（至少 192x192 和 512x512 PNG），放入 `public/icons/`
 - [ ] 2.3 在 `app/layout.tsx` 加入 `<link rel="manifest" href="/manifest.json">`
 

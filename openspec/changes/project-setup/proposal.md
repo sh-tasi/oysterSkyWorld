@@ -1,6 +1,6 @@
 ## Why
 
-skyScanner 專案需要一個完整的 Monorepo 骨架，將 Next.js 前端與 ASP.NET Core 後端放在同一個 repository 中，並建立開發環境所需的基礎設定，讓後續每個功能 change 都能在此基礎上進行開發。
+FlightPulse 專案需要一個完整的 Monorepo 骨架，將 Next.js 前端與 ASP.NET Core 後端放在同一個 repository 中，並建立開發環境所需的基礎設定，讓後續每個功能 change 都能在此基礎上進行開發。
 
 ## What Changes
 

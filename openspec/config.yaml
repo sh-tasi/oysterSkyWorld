@@ -1,7 +1,7 @@
 schema: spec-driven
 
 context: |
-  專案：skyScanner — 機票搜尋、比價與價格追蹤的個人 Web 應用
+  專案：FlightPulse — 機票搜尋、比價與價格追蹤的個人 Web 應用
 
   Tech stack:
     Frontend: Next.js (TypeScript)，部署到 Vercel
@@ -24,14 +24,13 @@ context: |
 
 rules:
   tasks:
-    - 每個功能 task 之前必須先有對應的測試 task
-    - 測試 task 格式：「撰寫 <功能名稱> 的測試（對應 spec: <scenario 名稱>）」
-    - 後端測試放在 SkyScanner.Tests 專案，前端測試放在 __tests__ 目錄
-    - task 順序：測試 → 實作 → 確認測試通過
+    - "TDD: 每個功能 task 前必須先有測試 task，順序為 測試 -> 實作 -> 確認通過"
+    - "後端測試放在 FlightPulse.Tests 專案，前端測試放在 __tests__ 目錄"
+    - "測試案例對應 specs/ 目錄下的 Scenario"
   design:
-    - 架構決策必須說明「為何選 X 而非 Y」
-    - 包含風險與緩解方式
+    - "架構決策必須說明為何選 X 而非 Y"
+    - "包含風險與緩解方式"
   specs:
-    - 每個 Requirement 至少一個 Scenario
-    - Scenario 必須使用 WHEN / THEN 格式
-    - 用 SHALL / MUST 描述必要需求，避免 should / may
+    - "每個 Requirement 至少一個 Scenario"
+    - "Scenario 使用 WHEN / THEN 格式，且必須用 4 個 # 號"
+    - "用 SHALL 或 MUST 描述必要需求，避免 should 或 may"

@@ -1,6 +1,6 @@
 ## Context
 
-skyScanner 是全新專案，沒有既有程式碼。需要在單一 repository 中建立 Next.js 前端和 ASP.NET Core 後端的開發基礎，並確保兩者可以互相溝通。後端採用 Clean Architecture 分層，方便後續功能 change 的擴充。
+FlightPulse 是全新專案，沒有既有程式碼。需要在單一 repository 中建立 Next.js 前端和 ASP.NET Core 後端的開發基礎，並確保兩者可以互相溝通。後端採用 Clean Architecture 分層，方便後續功能 change 的擴充。
 
 ## Goals / Non-Goals
 
@@ -28,10 +28,10 @@ skyScanner 是全新專案，沒有既有程式碼。需要在單一 repository 
 
 ```
 backend/src/
-  SkyScanner.Domain/         # Entities, Value Objects, Interfaces
-  SkyScanner.Application/    # Use Cases, DTOs, Service Interfaces
-  SkyScanner.Infrastructure/ # EF Core, Amadeus API, Notifications
-  SkyScanner.WebApi/         # Controllers, Middleware, DI 設定入口
+  FlightPulse.Domain/         # Entities, Value Objects, Interfaces
+  FlightPulse.Application/    # Use Cases, DTOs, Service Interfaces
+  FlightPulse.Infrastructure/ # EF Core, Amadeus API, Notifications
+  FlightPulse.WebApi/         # Controllers, Middleware, DI 設定入口
 ```
 
 `WebApi` 是啟動專案，負責組裝所有 DI。各層只依賴內層，不反向依賴。

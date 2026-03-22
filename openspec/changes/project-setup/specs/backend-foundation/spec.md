@@ -4,7 +4,7 @@
 ASP.NET Core Web API SHALL 能在本機以 `dotnet run` 啟動，並在 `https://localhost:5001` 提供服務。
 
 #### Scenario: 啟動成功
-- **WHEN** 執行 `dotnet run` 於 `backend/src/SkyScanner.WebApi/`
+- **WHEN** 執行 `dotnet run` 於 `backend/src/FlightPulse.WebApi/`
 - **THEN** 應用程式啟動且無錯誤，console 顯示監聽位址
 
 ### Requirement: Health Check Endpoint 存在
@@ -25,7 +25,7 @@ ASP.NET Core Web API SHALL 能在本機以 `dotnet run` 啟動，並在 `https:/
 各層 SHALL 只依賴比自己更內層的層，不得有反向依賴。
 
 #### Scenario: Domain 層無外部依賴
-- **WHEN** 檢查 `SkyScanner.Domain` 的 `.csproj`
+- **WHEN** 檢查 `FlightPulse.Domain` 的 `.csproj`
 - **THEN** 不包含任何對 Infrastructure 或 WebApi 的 ProjectReference
 
 #### Scenario: DI 正確組裝

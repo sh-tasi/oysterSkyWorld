@@ -8,7 +8,7 @@
 - **THEN** Vercel 自動 build 並部署，約 1-2 分鐘後新版本上線
 
 #### Scenario: 前端可存取後端 API
-- **WHEN** 使用者透過 Vercel 網址存取 skyScanner
+- **WHEN** 使用者透過 Vercel 網址存取 FlightPulse
 - **THEN** 前端成功呼叫後端 API（`NEXT_PUBLIC_API_URL` 指向 Railway 後端），無 CORS 錯誤
 
 ### Requirement: 前端環境變數在 Vercel 正確設定
