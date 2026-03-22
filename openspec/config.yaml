@@ -1,20 +1,37 @@
 schema: spec-driven
 
-# Project context (optional)
-# This is shown to AI when creating artifacts.
-# Add your tech stack, conventions, style guides, domain knowledge, etc.
-# Example:
-#   context: |
-#     Tech stack: TypeScript, React, Node.js
-#     We use conventional commits
-#     Domain: e-commerce platform
+context: |
+  專案：skyScanner — 機票搜尋、比價與價格追蹤的個人 Web 應用
 
-# Per-artifact rules (optional)
-# Add custom rules for specific artifacts.
-# Example:
-#   rules:
-#     proposal:
-#       - Keep proposals under 500 words
-#       - Always include a "Non-goals" section
-#     tasks:
-#       - Break tasks into chunks of max 2 hours
+  Tech stack:
+    Frontend: Next.js (TypeScript)，部署到 Vercel
+    Backend: ASP.NET Core Web API (C#)，Clean Architecture + DI，部署到 Railway
+    Database: PostgreSQL + Entity Framework Core (Code First)
+    Flight Data: Amadeus Flight Offers Search API
+    Auth: Email + Password，JWT 存於 httpOnly cookie，7 天效期
+    Notifications: Email (Resend API) + Telegram Bot API
+
+  測試策略（TDD）：
+    - 後端：xUnit + Moq
+    - 前端：Vitest + Testing Library
+    - 每個功能先寫測試（對應 spec.md 的 Scenario），再寫實作
+    - 測試案例直接來自 specs/<capability>/spec.md 的 #### Scenario
+
+  架構規範：
+    - Backend 分層：Domain / Application / Infrastructure / WebApi
+    - 各層只依賴比自己更內層的層，不得反向依賴
+    - 所有 Service 透過 DI 注入，不直接 new 實作類別
+
+rules:
+  tasks:
+    - 每個功能 task 之前必須先有對應的測試 task
+    - 測試 task 格式：「撰寫 <功能名稱> 的測試（對應 spec: <scenario 名稱>）」
+    - 後端測試放在 SkyScanner.Tests 專案，前端測試放在 __tests__ 目錄
+    - task 順序：測試 → 實作 → 確認測試通過
+  design:
+    - 架構決策必須說明「為何選 X 而非 Y」
+    - 包含風險與緩解方式
+  specs:
+    - 每個 Requirement 至少一個 Scenario
+    - Scenario 必須使用 WHEN / THEN 格式
+    - 用 SHALL / MUST 描述必要需求，避免 should / may
