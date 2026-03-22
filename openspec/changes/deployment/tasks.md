@@ -7,7 +7,7 @@
 ## 2. Railway - 後端與資料庫部署
 
 - [ ] 2.1 在 Railway 建立新專案，連接 GitHub repo
-- [ ] 2.2 新增後端服務，設定 Root Directory 為 `backend/src/FlightPulse.WebApi`
+- [ ] 2.2 新增後端服務，設定 Root Directory 為 `backend/src/oysterSkyWorld.WebApi`
 - [ ] 2.3 在 Railway 新增 PostgreSQL 服務，複製連線字串
 - [ ] 2.4 在後端服務設定所有環境變數（DB 連線字串、JWT_SECRET、AMADEUS_API_KEY、AMADEUS_API_SECRET、RESEND_API_KEY、TELEGRAM_BOT_TOKEN）
 - [ ] 2.5 部署後確認 `GET /health` 回傳 200

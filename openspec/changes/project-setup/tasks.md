@@ -5,10 +5,10 @@
 
 ## 2. 後端專案初始化
 
-- [ ] 2.1 建立 `backend/` 目錄，初始化 ASP.NET Core Web API 專案（`FlightPulse.WebApi`）
-- [ ] 2.2 建立 `FlightPulse.Domain` 類別庫專案
-- [ ] 2.3 建立 `FlightPulse.Application` 類別庫專案
-- [ ] 2.4 建立 `FlightPulse.Infrastructure` 類別庫專案
+- [ ] 2.1 建立 `backend/` 目錄，初始化 ASP.NET Core Web API 專案（`oysterSkyWorld.WebApi`）
+- [ ] 2.2 建立 `oysterSkyWorld.Domain` 類別庫專案
+- [ ] 2.3 建立 `oysterSkyWorld.Application` 類別庫專案
+- [ ] 2.4 建立 `oysterSkyWorld.Infrastructure` 類別庫專案
 - [ ] 2.5 設定各專案間的 ProjectReference（WebApi → Application → Domain，Infrastructure → Application）
 - [ ] 2.6 在 `WebApi` 加入 DI 設定（`builder.Services` 組裝各層 service）
 
@@ -33,6 +33,6 @@
 
 ## 6. 前端基本 Layout
 
-- [ ] 6.1 建立共用 `app/layout.tsx`，包含 navbar（顯示 "FlightPulse"）和主要內容區域
+- [ ] 6.1 建立共用 `app/layout.tsx`，包含 navbar（顯示 "oysterSkyWorld"）和主要內容區域
 - [ ] 6.2 建立首頁 `app/page.tsx`，在載入時呼叫後端 `GET /health` 並顯示狀態
 - [ ] 6.3 確認瀏覽器無 CORS 錯誤，health check 回傳正常

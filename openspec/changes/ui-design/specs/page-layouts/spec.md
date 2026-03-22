@@ -16,7 +16,7 @@
 
 #### Scenario: 首頁載入
 - **WHEN** 使用者開啟首頁
-- **THEN** 顯示 FlightPulse logo、大型搜尋表單，背景為淺色漸層
+- **THEN** 顯示 oysterSkyWorld logo、大型搜尋表單，背景為淺色漸層
 
 ### Requirement: 搜尋結果頁採用左篩選 + 右列表佈局
 系統 SHALL 在桌機版搜尋結果頁，左側顯示篩選欄（280px），右側顯示航班列表。

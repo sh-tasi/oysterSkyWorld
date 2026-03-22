@@ -1,6 +1,6 @@
 ## Context
 
-PWA 讓 FlightPulse 可以安裝到 iPhone 14 主畫面。iOS 16.4+ 已支援 Web Push 通知，但 PWA 安裝的核心價值在於全螢幕模式和快速啟動，不依賴推播通知。
+PWA 讓 oysterSkyWorld 可以安裝到 iPhone 14 主畫面。iOS 16.4+ 已支援 Web Push 通知，但 PWA 安裝的核心價值在於全螢幕模式和快速啟動，不依賴推播通知。
 
 ## Goals / Non-Goals
 

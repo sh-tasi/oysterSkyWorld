@@ -1,9 +1,9 @@
 services:
   postgres:
     image: postgres:16
-    container_name: flightpulse-db
+    container_name: oysterskyworld-db
     environment:
-      POSTGRES_DB: flightpulse
+      POSTGRES_DB: oysterskyworld
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
     ports:

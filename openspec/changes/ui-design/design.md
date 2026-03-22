@@ -70,7 +70,7 @@ border:      #e2e8f0  (slate-200)
 
 ### 6. 航班卡片特色設計
 
-相較 Skyscanner，我們的航班卡多一個 **「追蹤此價格」** 按鈕（Bell icon），這是 FlightPulse 的核心功能差異點。
+相較 Skyscanner，我們的航班卡多一個 **「追蹤此價格」** 按鈕（Bell icon），這是 oysterSkyWorld 的核心功能差異點。
 
 ```
 [ 航空 logo ] [ 出發 → 抵達 ] [ 時長/轉機 ] [ 票價 ] [ 選擇 → ] [ 🔔 追蹤 ]

@@ -1,4 +1,4 @@
-# FlightPulse — 設計文件
+# oysterSkyWorld — 設計文件
 日期：2026-03-22
 
 ## 概述
@@ -27,7 +27,7 @@
 ## 架構
 
 ```
-FlightPulse/
+oysterSkyWorld/
   frontend/               # Next.js (TypeScript)
     app/                  # App Router 頁面
     components/

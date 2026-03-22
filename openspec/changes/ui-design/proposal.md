@@ -4,7 +4,7 @@
 
 ## What Changes
 
-- 定義 FlightPulse 的色彩系統、字型、間距規範
+- 定義 oysterSkyWorld 的色彩系統、字型、間距規範
 - 定義共用元件風格：按鈕、輸入框、卡片、導覽列
 - 定義各主要頁面的佈局結構：首頁搜尋、搜尋結果、追蹤清單、設定、登入/註冊
 - 使用 Tailwind CSS 實作，定義 custom theme tokens

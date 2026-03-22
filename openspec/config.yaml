@@ -1,7 +1,7 @@
 schema: spec-driven
 
 context: |
-  專案：FlightPulse — 機票搜尋、比價與價格追蹤的個人 Web 應用
+  專案：oysterSkyWorld — 機票搜尋、比價與價格追蹤的個人 Web 應用
 
   Tech stack:
     Frontend: Next.js (TypeScript)，部署到 Vercel
@@ -25,7 +25,7 @@ context: |
 rules:
   tasks:
     - "TDD: 每個功能 task 前必須先有測試 task，順序為 測試 -> 實作 -> 確認通過"
-    - "後端測試放在 FlightPulse.Tests 專案，前端測試放在 __tests__ 目錄"
+    - "後端測試放在 oysterSkyWorld.Tests 專案，前端測試放在 __tests__ 目錄"
     - "測試案例對應 specs/ 目錄下的 Scenario"
   design:
     - "架構決策必須說明為何選 X 而非 Y"

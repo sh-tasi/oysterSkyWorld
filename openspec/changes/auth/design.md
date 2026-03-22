@@ -1,6 +1,6 @@
 ## Context
 
-FlightPulse 需要基本的身份驗證系統。目標使用者只有自己和女朋友，不需要企業級的 OAuth 或 MFA。重點是安全存儲密碼和安全傳遞 JWT。
+oysterSkyWorld 需要基本的身份驗證系統。目標使用者只有自己和女朋友，不需要企業級的 OAuth 或 MFA。重點是安全存儲密碼和安全傳遞 JWT。
 
 ## Goals / Non-Goals
 
